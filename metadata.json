@@ -1,0 +1,7 @@
+{
+  "name": "LuminaTeach AI",
+  "description": "An AI-powered teaching assistant that generates immersive audio-visual presentations and supports voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
